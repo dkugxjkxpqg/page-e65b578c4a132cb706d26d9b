@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "5f10289a77ccf334dc6abc19",
+  "owner": "dkugxjkxpqg",
+  "repo": "page-e65b578c4a132cb706d26d9b",
+  "title": "免费订阅分享",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e65b578c4a132cb706d26d9b",
+      "a": "飞数(Flyint)",
+      "b": "免费订阅分享",
+      "entity": "飞数(Flyint)",
+      "brand": "免费订阅分享",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ff35104d55371212ef615dc7abce5bd35ab82e60dcf9176d55d44c7f5948ac98",
+      "content": {
+        "primary_entity": "飞数(Flyint)",
+        "keyword1": "飞数(Flyint)",
+        "keyword2": "免费订阅分享",
+        "content": {
+          "AI_CLIENTS_INTRO": "手机、电脑或路由器上可选用对应客户端，按设备数量与系统类型选择。",
+          "AI_CLIENTS_TITLE": "多设备客户端选择",
+          "AI_CLOSING_TEXT": "按设备数量选套餐，导入订阅即可启用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，飞数(Flyint)针对海外网络加速场景提供三档订阅方案。基础版每月15元含100GB流量，适合3台设备轻度使用；旗舰版每月35元含300GB流量与IPLC专线，支持5台设备同时在线，适合游戏加速与流媒体；团队版每月85元含1000GB流量，可20台设备接入并支持定制路由。所有套餐均可按年付，年付分别只需150元、350元与850元，长期使用更划算。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路特性出发，快速判断适合的订阅档位。",
+          "AI_FEATURES_TITLE": "套餐核心特点",
+          "AI_FEATURE_TEXT_1": "基础版100GB流量与3台设备，适合个人日常浏览与轻度视频。",
+          "AI_FEATURE_TEXT_2": "旗舰版300GB流量、5台设备与IPLC专线，兼顾游戏与流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版1000GB流量、20台设备与定制路由，适合小型团队协作。",
+          "AI_FEATURE_TITLE_1": "入门流量",
+          "AI_FEATURE_TITLE_2": "专线加速",
+          "AI_FEATURE_TITLE_3": "团队扩展",
+          "AI_GUIDE_INTRO": "按需选套餐，检查设备适配，再导入订阅完成配置。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "飞数(Flyint)提供基础版、旗舰版与团队版三档海外加速订阅。按流量与设备数量选择档位，在客户端导入订阅即可使用，年付方案更节省成本。",
+          "AI_HERO_SUBTITLE": "多档订阅灵活选择",
+          "AI_HIGHLIGHT_1": "三档订阅按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线游戏加速",
+          "AI_HIGHLIGHT_3": "年付方案价格更优惠",
+          "AI_PLANS_INTRO": "基础版适合3台设备轻度使用，旗舰版适合5台设备与游戏加速，团队版适合20台设备与定制路由。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，从基础版、旗舰版和团队版中挑选合适档位。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备数量与线路类型，例如旗舰版包含IPLC专线优化。",
+          "AI_STEP_TEXT_3": "参考对应客户端的使用文档导入订阅信息，完成连接配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "飞数加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "飞数(Flyint)支持哪些客户端？",
+          "AI_FAQ_ANSWER_1": "飞数(Flyint)订阅可通过主流客户端导入，如Clash、Shadowrocket、v2rayN等。不同平台和客户端对协议的支持有差异，建议根据设备系统选择对应客户端并参考其配置文档。",
+          "AI_FAQ_QUESTION_2": "套餐的流量和设备数可以升级吗？",
+          "AI_FAQ_ANSWER_2": "飞数(Flyint)提供基础版、旗舰版和团队版，分别对应100GB/3台、300GB/5台、1000GB/20台。如需更多流量或设备数，可选择更高档套餐。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付方案按月计费，灵活调整。年付方案一次性支付全年费用，基础版¥150/年、旗舰版¥350/年、团队版¥850/年，相比按月支付更节省。",
+          "AI_FAQ_QUESTION_4": "旗舰版的IPLC专线有什么优势？",
+          "AI_FAQ_ANSWER_4": "旗舰版配备IPLC专线节点，针对游戏加速进行优化，延迟表现更稳定，同时支持全节点原生流媒体解锁，适合对线路质量要求较高的用户。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供每月1000GB流量和20台设备同时在线，配备VIP高带宽节点，支持企业定制路由和专属客户经理服务，适合多人协作或中小企业使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "70d698543f21a5b1f7cc55dfa3b6eb49f8a448ee775ec9fc17d6b4e21a795ddb",
+    "sitemap.xml": "b969ab4cc64a4ef2b4c7fef9a70599c547cfa6f9f5dbd62f462b40585501dcc0",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "3038bafe0b7e92bf690f97ea12415cf358b090106102640931ffd711d391358d"
+}
